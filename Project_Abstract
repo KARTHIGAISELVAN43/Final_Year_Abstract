@@ -1,0 +1,7 @@
+Abstract
+
+Human digitization plays a key role in today’s digital experiences, affecting areas like gaming, animation, and virtual reality. As the demand for realistic virtual characters rises, the need for smart systems that can create 3D human models from 2D video input is also growing. Traditional methods often give inaccurate results, struggle with single-view confusion, and cannot maintain consistent movement or detailed control over expressions.
+
+This project presents a monocular video-to-3D human reconstruction system that combines deep learning for pose estimation, silhouette masking, PCA-based shape deformation, and armature mapping. This approach creates realistic 3D models. The system uses benchmark datasets like Human3.6M, HumanEva-I, and MS-COCO to train models for body structure, motion accuracy, and real-world use. By merging these elements, the framework produces rigged 3D meshes that are ready for animation and keep natural movement across video frames.
+
+A refinement mechanism is added to reduce projection errors and ensure smooth motion, resulting in reliable performance. This system has many uses in game development, film production, visual effects, virtual and augmented reality, and digital human simulation. It offers an easy way to create realistic and controllable 3D avatars from regular video.
